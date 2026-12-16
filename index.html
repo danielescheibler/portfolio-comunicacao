@@ -10,8 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#FFFFFF; --bg-2:#F5F6F8; --ink:#17191D; --muted:#424A55;
-  --accent:#7B263F; --line:#D9DDE3; --white:#FFFFFF;
+  --bg:#FFFFFF; --bg-2:#EFF6FF; --ink:#080D18; --muted:#344054;
+  --accent:#2457E6; --line:#D6E3F5; --white:#FFFFFF;
   --serif:"Red Hat Display",system-ui,sans-serif; --sans:"Red Hat Display",system-ui,sans-serif;
   --max:1280px; --pad:clamp(1.25rem,4vw,3rem);
 }
@@ -96,7 +96,7 @@ header.scrolled{border-color:var(--line)}
 .card .meta{display:flex;justify-content:space-between;gap:1rem;margin-top:1rem;font-size:.8125rem;color:var(--muted);letter-spacing:.04em}
 .card h3{font-size:1.5rem;margin-top:.35rem}
 .card .more{font-size:.875rem;color:var(--accent);margin-top:.5rem;display:inline-block}
-.ph{width:100%;min-height:280px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.5rem;border:1px dashed  #D9DDE3;color:var(--muted);font-size:.875rem;text-align:center;padding:1.5rem;background:repeating-linear-gradient(135deg,var(--bg-2) 0 12px,#F5F6F8 12px 24px)}
+.ph{width:100%;min-height:280px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.5rem;border:1px dashed  #D6E3F5;color:var(--muted);font-size:.875rem;text-align:center;padding:1.5rem;background:repeating-linear-gradient(135deg,var(--bg-2) 0 12px,#EFF6FF 12px 24px)}
 .ph b{font:400 1.25rem var(--serif);color:var(--ink)}
 
 /* Modal */
@@ -111,7 +111,7 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
 .m-text dl div{padding:1rem 0;border-top:1px solid var(--line)}
 .m-text dt{font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.35rem}
 .m-text dd{color:var(--muted);font-size:.9875rem}
-.todo{display:inline-block;background:#E8EBEF;color:#252B35;font-size:.8125rem;padding:.15rem .5rem;border-radius:3px}
+.todo{display:inline-block;background:#EFF6FF;color:#080D18;font-size:.8125rem;padding:.15rem .5rem;border-radius:3px}
 .close{position:sticky;top:0;float:right;background:var(--ink);color:var(--bg);border:0;width:44px;height:44px;font-size:1.25rem;cursor:pointer}
 
 /* Experiência */
@@ -125,11 +125,11 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
 .job ul{grid-column:8/13;list-style:none;color:var(--muted);font-size:.9875rem}
 .job li{padding-left:1.25rem;position:relative;margin-bottom:.4rem}
 .job li::before{content:"";position:absolute;left:0;top:.7em;width:.5rem;height:1px;background:var(--accent)}
-.job.featured{background:#F5F6F8;color:var(--ink);padding:3rem clamp(1.25rem,3vw,2.5rem);margin:0 calc(-1*clamp(1.25rem,3vw,2.5rem));border:0}
-.job.featured .when,.job.featured ul,.job.featured .role p{color:#424A55}
+.job.featured{background:#EFF6FF;color:var(--ink);padding:3rem clamp(1.25rem,3vw,2.5rem);margin:0 calc(-1*clamp(1.25rem,3vw,2.5rem));border:0}
+.job.featured .when,.job.featured ul,.job.featured .role p{color:#344054}
 .job.featured h3{font-size:clamp(2rem,3.5vw,2.75rem)}
-.job.featured .badge{display:inline-block;font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#7B263F;margin-bottom:.75rem}
-.job.featured li::before{background:#7B263F}
+.job.featured .badge{display:inline-block;font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#2457E6;margin-bottom:.75rem}
+.job.featured li::before{background:#2457E6}
 .edu{margin-top:3rem;display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem;color:var(--muted);font-size:.9375rem}
 .edu>div{grid-column:span 4}
 .edu h4{font:600 .8125rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:.5rem}
@@ -150,18 +150,18 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
 .cert-list span{display:block;font-size:.82rem}
 
 /* Contato */
-.contact{background:#F5F6F8;color:var(--ink);border:0}
-.contact .eyebrow{color:#7B263F}
+.contact{background:#EFF6FF;color:var(--ink);border:0}
+.contact .eyebrow{color:#2457E6}
 .contact h2{font-size:clamp(2.75rem,7vw,6rem);font-weight:300;max-width:14ch;margin:1.5rem 0 2.5rem}
-.contact h2 em{color:#7B263F}
-.contact p{color:#424A55;max-width:46ch;margin-bottom:2.5rem}
+.contact h2 em{color:#2457E6}
+.contact p{color:#344054;max-width:46ch;margin-bottom:2.5rem}
 .contact .btn-primary{background:var(--bg);color:var(--ink);border-color:var(--bg)}
-.contact .btn-primary:hover{background:#7B263F;border-color:#7B263F}
-.contact .btn-ghost{color:var(--ink);border-color:#AEB6C1}
+.contact .btn-primary:hover{background:#2457E6;border-color:#2457E6}
+.contact .btn-ghost{color:var(--ink);border-color:#A9C5F0}
 .contact .btn-ghost:hover{background:var(--ink);color:#FFFFFF}
-.c-links{margin-top:4rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;padding-top:2rem;border-top:1px solid #E1E6EC;font-size:.9375rem}
-.c-links dt{font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#424A55;margin-bottom:.4rem}
-footer{background:#F5F6F8;color:#424A55;font-size:.8125rem;padding:2rem 0;border-top:1px solid #E1E6EC}
+.c-links{margin-top:4rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;padding-top:2rem;border-top:1px solid #D6E3F5;font-size:.9375rem}
+.c-links dt{font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#344054;margin-bottom:.4rem}
+footer{background:#EFF6FF;color:#344054;font-size:.8125rem;padding:2rem 0;border-top:1px solid #D6E3F5}
 
 /* Animação */
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
@@ -482,17 +482,24 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
 <style id="high-contrast-neutral">
 :root{--bg:#FFFFFF;--bg-2:#EFF6FF;--ink:#080D18;--muted:#344054;--accent:#2457E6;--line:#D6E3F5;--white:#FFFFFF}
-body,main,section{background-color:#FFFFFF;color:#080D18}
-header{background:rgba(255,255,255,.98)}
-.nav ul a,.hero .lead,.about-body,.fact dd,.card .meta,.job .when,.job .role p,.job ul,.edu,.cert-list li,.tools,.skills-sub,.contact p,.c-links dt,footer{color:#344054}
-.card .thumb,.hero-visual figure,.hero-visual img,.m-media{background:#EFF6FF}
-.job.featured,.contact,footer{background:#EFF6FF;color:#080D18}
-.btn-primary,.filters button[aria-pressed=true],.close{background:#080D18;color:#FFFFFF;border-color:#080D18}
-.btn-ghost,.btn,.menu-btn{color:#080D18;border-color:#080D18}
-.eyebrow,.hero h1 em,.about-quote em,.card .more,.m-text dt,.contact .eyebrow,.contact h2 em{color:#2457E6}
+html,body,main,section{background:#FFFFFF;color:#080D18}
+header{background:rgba(255,255,255,.98);border-color:#D6E3F5}
+footer,.contact,.job.featured{background:#EFF6FF;color:#080D18}
+h1,h2,h3,h4,h5,h6,strong,b,.edu h4,.skills-sub strong,.cert-list strong{color:#080D18}
+p,li,dd,.hero .lead,.about-body,.fact dd,.card .meta,.job .when,.job .role p,.job ul,.edu,.cert-list li,.tools,.skills-sub,.contact p,.c-links dt,.nav ul a{color:#344054}
+.eyebrow,.hero h1 em,.about-quote em,.card .more,.m-text dt,.contact .eyebrow,.contact h2 em,.job.featured .badge{color:#2457E6}
+.card .thumb,.hero-visual figure,.hero-visual img,.m-media,.skill-block{background:#EFF6FF;border-color:#D6E3F5}
 .ph{background:#EFF6FF;color:#344054;border-color:#A9C5F0}
-.filters button:hover{border-color:#2457E6;color:#2457E6}
-.btn-primary:hover,.contact .btn-primary:hover{background:#2457E6;border-color:#2457E6;color:#FFFFFF}
+.todo{background:#EFF6FF;color:#080D18;border:1px solid #A9C5F0}
+.btn-primary,.filters button[aria-pressed=true],.close{background:#080D18;color:#FFFFFF;border-color:#080D18}
+.btn-ghost,.btn,.menu-btn{background:transparent;color:#080D18;border-color:#080D18}
+.btn-primary:hover,.contact .btn-primary:hover,.filters button:hover{background:#2457E6;border-color:#2457E6;color:#FFFFFF}
+.btn-ghost:hover{background:#080D18;color:#FFFFFF}
+.contact .btn-primary{background:#080D18;color:#FFFFFF;border-color:#080D18}
+.contact .btn-ghost{color:#080D18;border-color:#A9C5F0}
+.contact .btn-ghost:hover{background:#080D18;color:#FFFFFF}
+.filters button{color:#080D18;border-color:#D6E3F5}
+.filters button:hover{color:#2457E6;border-color:#2457E6}
 a:focus-visible,button:focus-visible{outline:3px solid #2457E6;outline-offset:3px}
 </style>
 </body>
