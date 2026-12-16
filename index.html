@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniele Scheibler — Comunicação Interna e Comunicação Visual</title>
+<meta name="description" content="Portfólio de Daniele Scheibler: comunicação interna, endomarketing, design gráfico e produção audiovisual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F1EC; --bg-2:#EAE5DD; --ink:#1A1817; --muted:#55504A;
+  --accent:#9A3B26; --line:#CFC7BB; --white:#FFFDF9;
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
+  --max:1280px; --pad:clamp(1.25rem,4vw,3rem);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:1rem;background:var(--ink);color:var(--bg);padding:.75rem 1rem;z-index:100}
+.skip:focus{left:1rem}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font:600 .8125rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(2.25rem,5vw,4rem)}
+em{font-style:italic}
+section{padding:clamp(5rem,10vw,9rem) 0;border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem;margin-bottom:clamp(2.5rem,5vw,4.5rem);align-items:end}
+.sec-head .eyebrow{grid-column:1/4}
+.sec-head h2{grid-column:4/13}
+
+/* Nav */
+header{position:sticky;top:0;z-index:50;background:rgba(244,241,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.scrolled{border-color:var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{font:500 1.125rem var(--serif);text-decoration:none}
+.nav ul{display:flex;gap:2rem;list-style:none}
+.nav ul a{text-decoration:none;font-size:.9375rem;color:var(--muted);padding:.5rem 0;position:relative}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:.2rem;width:0;height:1px;background:var(--ink);transition:width .3s}
+.nav ul a:hover,.nav ul a:focus-visible{color:var(--ink)}
+.nav ul a:hover::after{width:100%}
+.menu-btn{display:none;background:none;border:1px solid var(--ink);padding:.5rem .9rem;font:500 .875rem var(--sans);cursor:pointer;color:var(--ink)}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.6rem;font:500 .9375rem var(--sans);text-decoration:none;border:1px solid var(--ink);transition:background .25s,color .25s;cursor:pointer}
+.btn-primary{background:var(--ink);color:var(--bg)}
+.btn-primary:hover{background:var(--accent);border-color:var(--accent)}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--bg)}
+
+/* Hero */
+.hero{border:0;padding:clamp(3rem,8vw,6rem) 0 clamp(4rem,8vw,7rem)}
+.hero-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem;align-items:end}
+.hero-text{grid-column:1/8}
+.hero h1{font-size:clamp(3.5rem,10vw,8.5rem);font-weight:300;margin:1.5rem 0 2rem}
+.hero h1 em{color:var(--accent)}
+.hero .lead{font-size:clamp(1.125rem,1.6vw,1.375rem);max-width:34ch;color:var(--muted);margin-bottom:2.5rem}
+.hero .lead strong{color:var(--ink);font-weight:500}
+.actions{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-visual{grid-column:8/13;position:relative;aspect-ratio:4/5}
+.hero-visual figure{position:absolute;overflow:hidden;background:var(--bg-2);box-shadow:0 20px 50px -20px rgba(26,24,23,.35)}
+.hero-visual .f1{inset:0 18% 22% 0}
+.hero-visual .f2{width:52%;aspect-ratio:1;right:0;bottom:0}
+.hero-visual img{width:100%;height:100%;object-fit:cover}
+.hero-tags{grid-column:1/13;display:flex;gap:2.5rem;flex-wrap:wrap;margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--line);font-size:.9375rem;color:var(--muted)}
+.hero-tags span::before{content:"— ";color:var(--accent)}
+
+/* Sobre */
+.about-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem}
+.about-quote{grid-column:1/7;font:300 clamp(1.75rem,3vw,2.5rem)/1.25 var(--serif);letter-spacing:-.01em}
+.about-quote em{color:var(--accent)}
+.about-body{grid-column:8/13;color:var(--muted)}
+.about-body p+p{margin-top:1.25rem}
+.about-facts{grid-column:1/13;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:4rem}
+.fact{border-top:1px solid var(--ink);padding-top:1rem}
+.fact dt{font:600 .8125rem var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.4rem}
+.fact dd{color:var(--muted)}
+
+/* Projetos */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:3rem}
+.filters button{background:transparent;border:1px solid var(--line);color:var(--ink);padding:.6rem 1.1rem;font:500 .875rem var(--sans);border-radius:100px;cursor:pointer;transition:all .2s}
+.filters button:hover{border-color:var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(1.5rem,3vw,2.5rem) 1.5rem}
+.card{grid-column:span 4;text-align:left;background:none;border:0;cursor:pointer;color:inherit;font:inherit}
+.card.wide{grid-column:span 8}
+.card[hidden]{display:none}
+.card .thumb{aspect-ratio:1;overflow:hidden;background:var(--bg-2);position:relative}
+.card.wide .thumb{aspect-ratio:16/9.6}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover .thumb img,.card:focus-visible .thumb img{transform:scale(1.04)}
+.card .meta{display:flex;justify-content:space-between;gap:1rem;margin-top:1rem;font-size:.8125rem;color:var(--muted);letter-spacing:.04em}
+.card h3{font-size:1.5rem;margin-top:.35rem}
+.card .more{font-size:.875rem;color:var(--accent);margin-top:.5rem;display:inline-block}
+.ph{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.5rem;border:1px dashed #A39A8D;color:var(--muted);font-size:.875rem;text-align:center;padding:1.5rem;background:repeating-linear-gradient(135deg,var(--bg-2) 0 12px,#E4DED5 12px 24px)}
+.ph b{font:400 1.25rem var(--serif);color:var(--ink)}
+
+/* Modal */
+dialog{border:0;padding:0;max-width:min(1100px,94vw);width:100%;max-height:92vh;background:var(--white);color:var(--ink);margin:auto}
+dialog::backdrop{background:rgba(26,24,23,.7)}
+.m-inner{display:grid;grid-template-columns:1.1fr 1fr}
+.m-media{background:var(--bg-2);display:flex;flex-direction:column;gap:2px}
+.m-media img{width:100%;height:auto}
+.m-media .ph{min-height:360px}
+.m-text{padding:clamp(1.5rem,4vw,3rem);overflow:auto;max-height:92vh}
+.m-text h3{font-size:clamp(1.75rem,3vw,2.5rem);margin:.75rem 0 1.5rem}
+.m-text dl div{padding:1rem 0;border-top:1px solid var(--line)}
+.m-text dt{font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.35rem}
+.m-text dd{color:var(--muted);font-size:.9875rem}
+.todo{display:inline-block;background:#F3E3C7;color:#5C3D00;font-size:.8125rem;padding:.15rem .5rem;border-radius:3px}
+.close{position:sticky;top:0;float:right;background:var(--ink);color:var(--bg);border:0;width:44px;height:44px;font-size:1.25rem;cursor:pointer}
+
+/* Experiência */
+.timeline{list-style:none}
+.job{display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem;padding:2.5rem 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job .when{grid-column:1/4;font-size:.9375rem;color:var(--muted)}
+.job .role{grid-column:4/8}
+.job .role h3{font-size:1.75rem}
+.job .role p{color:var(--muted);margin-top:.25rem}
+.job ul{grid-column:8/13;list-style:none;color:var(--muted);font-size:.9875rem}
+.job li{padding-left:1.25rem;position:relative;margin-bottom:.4rem}
+.job li::before{content:"";position:absolute;left:0;top:.7em;width:.5rem;height:1px;background:var(--accent)}
+.job.featured{background:var(--ink);color:var(--bg);padding:3rem clamp(1.25rem,3vw,2.5rem);margin:0 calc(-1*clamp(1.25rem,3vw,2.5rem));border:0}
+.job.featured .when,.job.featured ul,.job.featured .role p{color:#CFC8BE}
+.job.featured h3{font-size:clamp(2rem,3.5vw,2.75rem)}
+.job.featured .badge{display:inline-block;font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#F0B9A8;margin-bottom:.75rem}
+.job.featured li::before{background:#F0B9A8}
+.edu{margin-top:3rem;display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem;color:var(--muted);font-size:.9375rem}
+.edu>div{grid-column:span 4}
+.edu h4{font:600 .8125rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:.5rem}
+
+/* Competências */
+.skills-main{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.skill-block{background:var(--white);padding:clamp(2rem,4vw,3rem);border:1px solid var(--line)}
+.skill-block .num{font:300 1rem var(--serif);color:var(--accent)}
+.skill-block h3{font-size:clamp(1.75rem,3vw,2.5rem);margin:.5rem 0 1.5rem}
+.skill-block ul{list-style:none}
+.skill-block li{font:300 clamp(1.125rem,1.6vw,1.375rem) var(--serif);padding:.65rem 0;border-top:1px solid var(--line)}
+.skills-sub{margin-top:1.5rem;display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;padding:1.5rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.9375rem;color:var(--muted)}
+.skills-sub strong{font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+.tools{margin-top:1rem;font-size:.875rem;color:var(--muted)}
+
+/* Contato */
+.contact{background:var(--ink);color:var(--bg);border:0}
+.contact .eyebrow{color:#F0B9A8}
+.contact h2{font-size:clamp(2.75rem,7vw,6rem);font-weight:300;max-width:14ch;margin:1.5rem 0 2.5rem}
+.contact h2 em{color:#F0B9A8}
+.contact p{color:#CFC8BE;max-width:46ch;margin-bottom:2.5rem}
+.contact .btn-primary{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.contact .btn-primary:hover{background:#F0B9A8;border-color:#F0B9A8}
+.contact .btn-ghost{color:var(--bg);border-color:var(--bg)}
+.contact .btn-ghost:hover{background:var(--bg);color:var(--ink)}
+.c-links{margin-top:4rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;padding-top:2rem;border-top:1px solid #4A4541;font-size:.9375rem}
+.c-links dt{font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#A9A198;margin-bottom:.4rem}
+footer{background:var(--ink);color:#A9A198;font-size:.8125rem;padding:2rem 0;border-top:1px solid #4A4541}
+
+/* Animação */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Responsivo */
+@media (max-width:900px){
+  .menu-btn{display:block}
+  .nav ul{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:1rem var(--pad)}
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:.85rem 0}
+  .hero-text,.hero-visual,.sec-head .eyebrow,.sec-head h2,.about-quote,.about-body,.job .when,.job .role,.job ul{grid-column:1/13}
+  .hero-visual{max-width:480px}
+  .about-facts,.c-links{grid-template-columns:1fr}
+  .card,.card.wide{grid-column:span 6}
+  .skills-main{grid-template-columns:1fr}
+  .m-inner{grid-template-columns:1fr}
+  .edu>div{grid-column:1/13}
+}
+@media (max-width:560px){.card,.card.wide{grid-column:1/13}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header id="topo">
+  <nav class="wrap nav" aria-label="Principal">
+    <a href="#inicio" class="logo">Daniele Scheibler</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#experiencia">Experiência</a></li>
+      <li><a href="#competencias">Competências</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="conteudo">
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Comunicação Interna · Comunicação Visual · Design</p>
+        <h1>Daniele<br><em>Scheibler</em></h1>
+        <p class="lead">Transformo pautas internas em <strong>comunicação clara, bonita e pronta para circular</strong>: do planejamento da mensagem à peça final, à foto e ao vídeo.</p>
+        <div class="actions">
+          <a href="#projetos" class="btn btn-primary">Ver projetos <span aria-hidden="true">→</span></a>
+          <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal" aria-hidden="true">
+        <figure class="f1"><img src="assets/natal-ticket.jpg" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',innerHTML:'<b>Peça em destaque</b>'}))"></figure>
+        <figure class="f2"><img src="assets/wellhub-card.jpg" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',innerHTML:'<b>Peça</b>'}))"></figure>
+      </div>
+      <div class="hero-tags reveal">
+        <span>Campanhas de cultura e engajamento</span>
+        <span>Design gráfico</span>
+        <span>Foto e vídeo</span>
+        <span>Campo Bom, RS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow">01 — Sobre</p><h2>Entre a ideia e a <em>entrega</em>.</h2></div>
+      <div class="about-grid">
+        <p class="about-quote reveal">Penso visualmente, mas o que me move é ver a mensagem <em>chegar</em> às pessoas certas, do jeito certo.</p>
+        <div class="about-body reveal">
+          <p>Sou profissional de Comunicação Interna e Design. Na Arezzo&amp;Co, atuei como Analista de Comunicação Interna Jr, criando materiais visuais, apoiando campanhas de clima, cultura e engajamento, captando e editando fotos e vídeos e ajudando a tirar eventos internos do papel.</p>
+          <p>Antes disso, passei três anos como designer autônoma de comunicação visual e digital: identidades visuais, peças digitais, edição em Premiere e After Effects e muito cuidado com hierarquia e clareza da informação.</p>
+          <p>Também desenvolvi repertório em UX/UI e análise de dados, que complementa meu trabalho com comunicação e design.</p>
+        </div>
+        <dl class="about-facts">
+          <div class="fact reveal"><dt>Planejo</dt><dd>Entendo a demanda, organizo a informação e defino a melhor forma de comunicar.</dd></div>
+          <div class="fact reveal"><dt>Crio</dt><dd>Peças gráficas, conteúdos visuais, fotos e vídeos alinhados à identidade da marca.</dd></div>
+          <div class="fact reveal"><dt>Executo</dt><dd>Desdobro campanhas, apoio eventos e acompanho as entregas até o fim.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projetos">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow">02 — Projetos</p><h2>Trabalhos <em>selecionados</em></h2></div>
+      <div class="filters" role="group" aria-label="Filtrar projetos por categoria"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- EXPERIÊNCIA -->
+  <section id="experiencia">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow">03 — Experiência</p><h2>Trajetória</h2></div>
+      <ol class="timeline">
+        <li class="job featured reveal">
+          <p class="when">ago 2026 — dez 2026<br>4 meses</p>
+          <div class="role"><span class="badge">Experiência mais recente</span><h3>Analista de Comunicação Interna Jr</h3><p>Arezzo&amp;Co</p></div>
+          <ul>
+            <li>Criação de materiais visuais para comunicação interna</li>
+            <li>Apoio a campanhas de clima, cultura e engajamento</li>
+            <li>Desdobramento de campanhas corporativas</li>
+            <li>Captação e edição de fotos e vídeos para conteúdos internos</li>
+            <li>Apoio à organização e execução de eventos internos presenciais e online</li>
+            <li>Ideias para melhoria contínua dos canais e ações de comunicação interna</li>
+            <li>Suporte às demandas da área, alinhado à identidade e aos valores da empresa</li>
+          </ul>
+        </li>
+        <li class="job reveal">
+          <p class="when">jan 2023 — jan 2026<br>3 anos e 1 mês</p>
+          <div class="role"><h3>Designer de Comunicação Visual e Digital</h3><p>Autônoma · Campo Bom, RS</p></div>
+          <ul>
+            <li>Hierarquia visual, tipografia e composição em peças digitais e interfaces</li>
+            <li>Conteúdo visual com foco em narrativa, em Adobe Premiere e After Effects</li>
+            <li>Criação de identidades visuais para projetos e marcas</li>
+            <li>Microcopy para comunicação clara em interfaces digitais</li>
+            <li>Atendimento a clientes e refinamento de soluções a partir de feedback</li>
+            <li>Consistência visual entre peças e projetos; uso de IA no processo criativo</li>
+          </ul>
+        </li>
+        <li class="job reveal">
+          <p class="when">dez 2021 — mai 2022<br>6 meses</p>
+          <div class="role"><h3>Atendente de farmácia</h3><p>Farmácia Apoteka · Campo Bom, RS</p></div>
+          <ul>
+            <li>Atendimento com foco em clareza e resolução de dúvidas</li>
+            <li>Comunicação objetiva com clientes e equipe</li>
+          </ul>
+        </li>
+      </ol>
+      <div class="edu reveal">
+        <div><h4>Formação</h4><p>Design Gráfico<br>Até o 6º semestre cursado</p></div>
+        <div><h4>Certificações</h4><p>Google UX Design · Google Data Analytics</p></div>
+        <div><h4>Idiomas</h4><p>Português (nativo) · Inglês (profissional pleno)</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETÊNCIAS -->
+  <section id="competencias">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow">04 — Competências</p><h2>O que eu <em>trago</em> para o time</h2></div>
+      <div class="skills-main">
+        <div class="skill-block reveal">
+          <span class="num">i.</span><h3>Comunicação e estratégia</h3>
+          <ul><li>Comunicação interna</li><li>Campanhas de cultura e engajamento</li><li>Comunicação corporativa</li><li>Endomarketing</li></ul>
+        </div>
+        <div class="skill-block reveal">
+          <span class="num">ii.</span><h3>Criação e produção</h3>
+          <ul><li>Design gráfico</li><li>Comunicação visual</li><li>Fotografia</li><li>Edição de vídeo</li><li>Motion design</li><li>Produção de conteúdo</li></ul>
+        </div>
+      </div>
+      <div class="skills-sub reveal">
+        <strong>Complementares</strong>
+        <span>UX/UI Design</span><span>Pesquisa e análise de dados</span><span>Desenvolvimento front-end (HTML, CSS, JavaScript, React)</span>
+      </div>
+      <p class="tools reveal">Ferramentas: Photoshop · Illustrator · Figma · Premiere · After Effects</p>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contact" id="contato">
+    <div class="wrap">
+      <p class="eyebrow reveal">05 — Contato</p>
+      <h2 class="reveal">Vamos <em>comunicar</em> juntos?</h2>
+      <p class="reveal">Estou aberta a oportunidades em comunicação interna, endomarketing, comunicação e cultura e comunicação visual, além de projetos de design.</p>
+      <div class="actions reveal">
+        <a class="btn btn-primary" href="mailto:danielescheibler@gmail.com?subject=Oportunidade%20profissional">Enviar e-mail <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/danielescheibler" target="_blank" rel="noopener">LinkedIn <span class="sr">(abre em nova aba)</span></a>
+      </div>
+      <dl class="c-links reveal">
+        <div><dt>E-mail</dt><dd><a href="mailto:danielescheibler@gmail.com">danielescheibler@gmail.com</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/danielescheibler" target="_blank" rel="noopener">/in/danielescheibler</a></dd></div>
+        <div><dt>Localização</dt><dd>Campo Bom, RS · Brasil</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Daniele Scheibler. As peças corporativas exibidas pertencem às respectivas empresas e aparecem aqui apenas como portfólio.</div></footer>
+
+<dialog id="modal" aria-labelledby="m-title">
+  <button class="close" aria-label="Fechar detalhes">✕</button>
+  <div class="m-inner">
+    <div class="m-media" id="m-media"></div>
+    <div class="m-text">
+      <p class="eyebrow" id="m-cat"></p>
+      <h3 id="m-title"></h3>
+      <dl id="m-dl"></dl>
+    </div>
+  </div>
+</dialog>
+
+<script>
+const TODO = t => `<span class="todo">[a confirmar] ${t||''}</span>`;
+const CATS = ["Todos","Comunicação Interna","Campanhas e Endomarketing","Comunicação Visual e Design Gráfico","Fotografia e Produção Audiovisual","Eventos e Ações Internas","Projetos Digitais"];
+
+const PROJECTS = [
+ {id:"natal", wide:true, cat:"Campanhas e Endomarketing", org:"Arezzo&Co · 2026",
+  title:"Crédito extra de Natal no cartão Ticket",
+  imgs:["natal-ticket.jpg"], alt:"Peça para redes internas com mão de Papai Noel segurando um celular que mostra notificação de crédito extra de Natal no cartão Ticket.",
+  contexto:"Comunicação aos colaboradores sobre o crédito adicional de Natal no cartão Ticket, disponível em 18/12.",
+  objetivo:"Anunciar o benefício de forma calorosa e direta, com a data em destaque.",
+  participacao:TODO("Descreva sua participação: criação da peça, redação, tratamento de imagem…"),
+  processo:"Composição com fotografia e notificação de celular simulada para mostrar o benefício na prática, com texto curto e hierarquia clara.",
+  materiais:"Peça quadrada para canais digitais internos."+" "+TODO("outros formatos?")},
+ {id:"wellhub", cat:"Comunicação Interna", org:"Arezzo&Co · Wellhub · 2026",
+  title:"Atualização nos valores dos planos Wellhub",
+  imgs:["wellhub-card.jpg","wellhub-tabela.jpg"], alt:"Peças sobre a atualização de valores dos planos Wellhub, com fotos de atividade física e tabela de preços.",
+  contexto:"Mudança nos valores dos planos Wellhub para colaboradores, com regras diferentes para assinaturas atuais (a partir da renovação em ou após 05/02/2027) e novas assinaturas (a partir de 05/01/2027).",
+  objetivo:"Explicar uma mudança de preço sensível com transparência, deixando datas e valores fáceis de consultar.",
+  participacao:TODO("Sua atuação nesta peça"),
+  processo:"Tabela comparativa entre assinatura mensal e anual por plano, com destaque para o novo plano Starter+ e para as datas de vigência.",
+  materiais:"Card de anúncio e peça com tabela de valores."},
+ {id:"decole", cat:"Campanhas e Endomarketing", org:"Arezzo&Co · Wellhub · 2026",
+  title:"Campanha Decole com Wellhub",
+  imgs:["decole-wellhub.jpg"], alt:"Peça de divulgação da campanha Decole com Wellhub, com sorteio de prêmios de 10 mil reais.",
+  contexto:"Divulgação interna da campanha da Wellhub em parceria com a Decolar, que sorteia 20 prêmios de R$ 10 mil para participantes elegíveis.",
+  objetivo:"Estimular a participação, explicando os requisitos e o prazo de inscrição (até 19/11).",
+  participacao:TODO(),
+  processo:"Chamada forte com o valor do prêmio, passos de participação em lista e QR Code para acesso direto.",
+  materiais:"Peça digital com QR Code."},
+ {id:"saude", cat:"Comunicação Interna", org:"Arezzo&Co · 2026",
+  title:"Plano de saúde: prazos para movimentações",
+  imgs:["plano-saude.jpg"], alt:"Peça informativa sobre prazos de inclusão e exclusão no plano de saúde no fim do ano.",
+  contexto:"Aviso sobre o período de 18/11 a 31/12, em que inclusões e exclusões no plano de saúde só são processadas em 2027, devido ao fechamento financeiro das operadoras.",
+  objetivo:"Evitar dúvidas e solicitações atrasadas, destacando o prazo limite de 17/11 e o canal do Time de Benefícios.",
+  participacao:TODO(),
+  processo:"Informação organizada em blocos: período, vigência de inclusões e exclusões, justificativa e chamada para ação.",
+  materiais:"Peça informativa digital."},
+ {id:"pizzas", cat:"Comunicação Visual e Design Gráfico", org:"Arezzo&Co · New Value · 2026",
+  title:"Benefícios de parceiros: pizzarias",
+  imgs:["pizza-bella-donna.jpg","pizza-ditto.jpg"], alt:"Duas peças de divulgação de descontos em pizzarias parceiras para colaboradores.",
+  contexto:"Divulgação de descontos para colaboradores pela plataforma New Value: 10% na La Bella Donna Pizzaria (Campo Bom) e 15% na Tenho Ditto Pizzaria.",
+  objetivo:"Tornar o benefício atrativo e explicar como usar, passo a passo.",
+  participacao:TODO(),
+  processo:"Linguagem visual apetitosa, com o desconto em destaque e instruções numeradas ou lista de condições.",
+  materiais:"Duas peças digitais, uma com QR Code."},
+ {id:"vitrine", cat:"Comunicação Visual e Design Gráfico", org:TODO("empresa/contexto"),
+  title:"Ilustração natalina: vitrine",
+  imgs:["vitrine-natal.jpg"], alt:"Ilustração de uma personagem com gorro de Papai Noel diante de uma estante dourada com calçados e bolsas.",
+  contexto:TODO("Para qual campanha ou peça esta ilustração foi feita?"),
+  objetivo:TODO(),
+  participacao:TODO("Ex.: direção de arte, geração/edição com IA, composição"),
+  processo:TODO(), materiais:"Ilustração com fundo recortado."},
+ {id:"av", cat:"Fotografia e Produção Audiovisual", org:"Espaço reservado", placeholder:"Vídeos e fotos",
+  title:"Fotografia e vídeo para conteúdos internos",
+  contexto:TODO("Adicione aqui seus vídeos (YouTube/Vimeo não listado) e fotos"), objetivo:TODO(), participacao:"Captação e edição de fotos e vídeos.", processo:TODO(), materiais:TODO()},
+ {id:"eventos", cat:"Eventos e Ações Internas", org:"Espaço reservado", placeholder:"Registros de eventos",
+  title:"Eventos internos presenciais e online",
+  contexto:TODO("Adicione eventos que você apoiou"), objetivo:TODO(), participacao:"Apoio à organização e execução.", processo:TODO(), materiais:TODO()},
+ {id:"digital", cat:"Projetos Digitais", org:"Trabalho autônomo · Espaço reservado", placeholder:"Identidades e peças digitais",
+  title:"Identidades visuais e peças digitais",
+  contexto:TODO("Adicione projetos do período autônomo (2023–2026)"), objetivo:TODO(), participacao:TODO(), processo:TODO(), materiais:TODO()}
+];
+
+const ph = t => `<div class="ph"><b>${t}</b>Material a ser inserido</div>`;
+const imgTag = (src,alt) => `<img src="assets/${src}" alt="${alt}" loading="lazy" onerror="this.outerHTML='${ph('Imagem pendente').replace(/'/g,"&#39;")}'">`;
+
+// Filtros
+const filters = document.querySelector('.filters');
+CATS.forEach((c,i)=>{
+  const b=document.createElement('button');
+  b.textContent=c; b.setAttribute('aria-pressed',i===0);
+  b.onclick=()=>{
+    filters.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    document.querySelectorAll('.card').forEach(card=>card.hidden=!(c==="Todos"||card.dataset.cat===c));
+  };
+  filters.appendChild(b);
+});
+
+// Cards
+const grid=document.getElementById('grid');
+PROJECTS.forEach(p=>{
+  const b=document.createElement('button');
+  b.className='card reveal'+(p.wide?' wide':''); b.dataset.cat=p.cat;
+  b.setAttribute('aria-label',`${p.title}: abrir detalhes`);
+  b.innerHTML=`<div class="thumb">${p.imgs?imgTag(p.imgs[0],""):ph(p.placeholder)}</div>
+    <div class="meta"><span>${p.cat}</span></div>
+    <h3>${p.title}</h3><span class="more">Ver detalhes →</span>`;
+  b.onclick=()=>openModal(p);
+  grid.appendChild(b);
+});
+
+// Modal
+const modal=document.getElementById('modal');
+function openModal(p){
+  document.getElementById('m-media').innerHTML=p.imgs?p.imgs.map(s=>imgTag(s,p.alt)).join(''):ph(p.placeholder);
+  document.getElementById('m-cat').innerHTML=`${p.cat} · ${p.org}`;
+  document.getElementById('m-title').textContent=p.title;
+  const rows=[["Contexto",p.contexto],["Objetivo",p.objetivo],["Minha participação",p.participacao],["Processo de criação",p.processo],["Materiais desenvolvidos",p.materiais],["Resultados",p.resultados||TODO("Inclua apenas resultados reais, se houver")]];
+  document.getElementById('m-dl').innerHTML=rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+  modal.showModal();
+}
+modal.querySelector('.close').onclick=()=>modal.close();
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+
+// Menu mobile
+const mb=document.querySelector('.menu-btn'), menu=document.getElementById('menu');
+mb.onclick=()=>{const o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');mb.setAttribute('aria-expanded',false)});
+
+// Header e animações
+const hdr=document.getElementById('topo');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+<style>.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}</style>
+</body>
+</html>
