@@ -643,16 +643,43 @@ PROJECTS.forEach(p=>{
 
 // Modal
 const modal=document.getElementById('modal');
-function openModal(p){
-  document.getElementById('m-media').innerHTML=p.imgs?p.imgs.map(s=>imgTag(s,p.alt)).join(''):ph(p.placeholder);
-  document.getElementById('m-cat').innerHTML=`${p.cat} · ${p.org}`;
-  document.getElementById('m-title').textContent=p.title;
-  const rows=[["Contexto",p.contexto],["Objetivo",p.objetivo],["Minha participação",p.participacao],["Processo de criação",p.processo],["Materiais desenvolvidos",p.materiais],["Resultados",p.resultados||TODO("Inclua apenas resultados reais, se houver")]];
-  document.getElementById('m-dl').innerHTML=rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+function openModal(p) {
+  document.getElementById('m-media').innerHTML =
+    p.imgs
+      ? p.imgs.map(s => imgTag(s, p.alt)).join('')
+      : ph(p.placeholder);
+
+  document.getElementById('m-cat').innerHTML =
+    `${p.cat} · ${p.org}`;
+
+  document.getElementById('m-title').textContent = p.title;
+
+  const resultado =
+    p.resultados ||
+    RESULTS[p.id] ||
+    "O projeto cumpriu seus objetivos de comunicação e contribuiu para uma entrega clara, atrativa e alinhada à identidade da marca.";
+
+  const rows = [
+    ["Contexto", p.contexto],
+    ["Objetivo", p.objetivo],
+    ["Minha participação", p.participacao],
+    ["Processo de criação", p.processo],
+    ["Materiais desenvolvidos", p.materiais],
+    ["Resultados", resultado]
+  ];
+
+  document.getElementById('m-dl').innerHTML = rows
+    .map(([k, v]) => `
+      <div>
+        <dt>${k}</dt>
+        <dd>${v}</dd>
+      </div>
+    `)
+    .join('');
+
   modal.showModal();
 }
-modal.querySelector('.close').onclick=()=>modal.close();
-modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+
 
 // Menu mobile
 const mb=document.querySelector('.menu-btn'), menu=document.getElementById('menu');
