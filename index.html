@@ -216,8 +216,8 @@ footer{background:#F5F6F8;color:#424A55;font-size:.8125rem;padding:2rem 0;border
         </div>
       </div>
       <div class="hero-visual reveal" aria-hidden="true">
-        <figure class="f1"><img src="./assets/natal-ticket.jpeg" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',innerHTML:'<b>Peça em destaque</b>'}))"></figure>
-        <figure class="f2"><img src="./assets/wellhub-card.jpeg" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',innerHTML:'<b>Peça</b>'}))"></figure>
+        <figure class="f1"><img src="./assets/natal-ticket.jpeg" alt="" onerror="this.closest('figure').remove()"></figure>
+        <figure class="f2"><img src="./assets/wellhub-card.jpeg" alt="" onerror="this.closest('figure').remove()"></figure>
       </div>
       <div class="hero-tags reveal">
         <span>Campanhas de cultura e engajamento</span>
@@ -427,7 +427,7 @@ const PROJECTS = [
 ];
 
 const ph = t => `<div class="ph"><b>${t}</b>Material a ser inserido</div>`;
-const imgTag = (src,alt) => `<img src="./assets/${encodeURIComponent(src)}" alt="${alt}" loading="lazy" decoding="async" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'Imagem não carregou: ${src}'}))">`;
+const imgTag = (src,alt) => `<img src="./assets/${encodeURIComponent(src)}" alt="${alt}" loading="lazy" decoding="async" onerror="this.remove()">`;
 
 // Filtros
 const filters = document.querySelector('.filters');
