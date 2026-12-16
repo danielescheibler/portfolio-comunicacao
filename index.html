@@ -611,12 +611,8 @@ const PROJECTS = [
  {id:"digital", cat:"Projetos Digitais", org:"Trabalho autônomo · Espaço reservado", placeholder:"Identidades e peças digitais",
   title:"Identidades visuais e peças digitais",
   contexto:TODO("Adicione projetos do período autônomo (2023–2026)"), objetivo:TODO(), participacao:TODO(), processo:TODO(), materiais:TODO()}
-];
-
- const ph = t => `<div class="ph"><b>${t}</b>Material a ser inserido</div>`;
-const imgTag = (src,alt) => `<img class="portfolio-image" src="./assets/${encodeURIComponent(src)}" alt="${alt}" loading="lazy" decoding="async" onerror="this.remove()">`;
-
-  const RESULTS = {
+]
+    const RESULTS = {
   natal: "A comunicação informou o benefício de forma clara e acolhedora, facilitando o entendimento sobre o crédito extra e sua data de disponibilidade.",
 
   wellhub: "A atualização foi comunicada com transparência, permitindo que os colaboradores consultassem facilmente os novos valores, planos e períodos de vigência.",
@@ -635,6 +631,12 @@ const imgTag = (src,alt) => `<img class="portfolio-image" src="./assets/${encode
 
   digital: "Os projetos fortaleceram a identidade visual das marcas e tornaram as comunicações mais consistentes, profissionais e fáceis de reconhecer."
 };
+   ;
+
+ const ph = t => `<div class="ph"><b>${t}</b>Material a ser inserido</div>`;
+const imgTag = (src,alt) => `<img class="portfolio-image" src="./assets/${encodeURIComponent(src)}" alt="${alt}" loading="lazy" decoding="async" onerror="this.remove()">`;
+
+ 
    
 // Filtros
 const filters = document.querySelector('.filters');
