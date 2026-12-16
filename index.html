@@ -10,8 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#E9EDF2; --bg-2:#DCE3EA; --ink:#202936; --muted:#657181;
-  --accent:#843B55; --line:#C9D2DC; --white:#F7F9FB;
+  --bg:#F8FAFC; --bg-2:#F0F3F7; --ink:#252B35; --muted:#6E7887;
+  --accent:#8A435C; --line:#E1E6EC; --white:#FFFFFF;
   --serif:"Red Hat Display",system-ui,sans-serif; --sans:"Red Hat Display",system-ui,sans-serif;
   --max:1280px; --pad:clamp(1.25rem,4vw,3rem);
 }
@@ -34,7 +34,7 @@ section{padding:clamp(5rem,10vw,9rem) 0;border-top:1px solid var(--line)}
 .sec-head h2{grid-column:4/13}
 
 /* Nav */
-header{position:sticky;top:0;z-index:50;background:rgba(233,237,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s}
+header{position:sticky;top:0;z-index:50;background:rgba(248,250,252,.96);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s}
 header.scrolled{border-color:var(--line)}
 .nav{display:flex;justify-content:space-between;align-items:center;height:72px}
 .logo{font:500 1.125rem var(--serif);text-decoration:none}
@@ -125,11 +125,11 @@ dialog::backdrop{background:rgba(35,47,62,.68)}
 .job ul{grid-column:8/13;list-style:none;color:var(--muted);font-size:.9875rem}
 .job li{padding-left:1.25rem;position:relative;margin-bottom:.4rem}
 .job li::before{content:"";position:absolute;left:0;top:.7em;width:.5rem;height:1px;background:var(--accent)}
-.job.featured{background:#DCE4EC;color:var(--ink);padding:3rem clamp(1.25rem,3vw,2.5rem);margin:0 calc(-1*clamp(1.25rem,3vw,2.5rem));border:0}
-.job.featured .when,.job.featured ul,.job.featured .role p{color:#596778}
+.job.featured{background:#F0F3F7;color:var(--ink);padding:3rem clamp(1.25rem,3vw,2.5rem);margin:0 calc(-1*clamp(1.25rem,3vw,2.5rem));border:0}
+.job.featured .when,.job.featured ul,.job.featured .role p{color:#6E7887}
 .job.featured h3{font-size:clamp(2rem,3.5vw,2.75rem)}
-.job.featured .badge{display:inline-block;font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#843B55;margin-bottom:.75rem}
-.job.featured li::before{background:#843B55}
+.job.featured .badge{display:inline-block;font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#8A435C;margin-bottom:.75rem}
+.job.featured li::before{background:#8A435C}
 .edu{margin-top:3rem;display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem;color:var(--muted);font-size:.9375rem}
 .edu>div{grid-column:span 4}
 .edu h4{font:600 .8125rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:.5rem}
@@ -150,18 +150,18 @@ dialog::backdrop{background:rgba(35,47,62,.68)}
 .cert-list span{display:block;font-size:.82rem}
 
 /* Contato */
-.contact{background:#DCE4EC;color:var(--ink);border:0}
-.contact .eyebrow{color:#843B55}
+.contact{background:#F0F3F7;color:var(--ink);border:0}
+.contact .eyebrow{color:#8A435C}
 .contact h2{font-size:clamp(2.75rem,7vw,6rem);font-weight:300;max-width:14ch;margin:1.5rem 0 2.5rem}
-.contact h2 em{color:#843B55}
-.contact p{color:#596778;max-width:46ch;margin-bottom:2.5rem}
+.contact h2 em{color:#8A435C}
+.contact p{color:#6E7887;max-width:46ch;margin-bottom:2.5rem}
 .contact .btn-primary{background:var(--bg);color:var(--ink);border-color:var(--bg)}
-.contact .btn-primary:hover{background:#843B55;border-color:#843B55}
-.contact .btn-ghost{color:var(--bg);border-color:var(--bg)}
-.contact .btn-ghost:hover{background:var(--bg);color:var(--ink)}
-.c-links{margin-top:4rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;padding-top:2rem;border-top:1px solid #C2CCD6;font-size:.9375rem}
+.contact .btn-primary:hover{background:#8A435C;border-color:#8A435C}
+.contact .btn-ghost{color:var(--ink);border-color:#BFC9D5}
+.contact .btn-ghost:hover{background:var(--ink);color:#FFFFFF}
+.c-links{margin-top:4rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;padding-top:2rem;border-top:1px solid #E1E6EC;font-size:.9375rem}
 .c-links dt{font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#657181;margin-bottom:.4rem}
-footer{background:var(--ink);color:#657181;font-size:.8125rem;padding:2rem 0;border-top:1px solid #C2CCD6}
+footer{background:#EEF2F6;color:#6E7887;font-size:.8125rem;padding:2rem 0;border-top:1px solid #E1E6EC}
 
 /* Animação */
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
