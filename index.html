@@ -7,12 +7,12 @@
 <meta name="description" content="Portfólio de Daniele Scheibler: comunicação interna, endomarketing, design gráfico e produção audiovisual.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#F4F1EC; --bg-2:#EAE5DD; --ink:#1A1817; --muted:#55504A;
-  --accent:#9A3B26; --line:#CFC7BB; --white:#FFFDF9;
-  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
+  --bg:#111216; --bg-2:#1C1D24; --ink:#F2F0F3; --muted:#B7B4BE;
+  --accent:#A33450; --line:#393943; --white:#1A1B21;
+  --serif:"Red Hat Display",system-ui,sans-serif; --sans:"Red Hat Display",system-ui,sans-serif;
   --max:1280px; --pad:clamp(1.25rem,4vw,3rem);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -34,7 +34,7 @@ section{padding:clamp(5rem,10vw,9rem) 0;border-top:1px solid var(--line)}
 .sec-head h2{grid-column:4/13}
 
 /* Nav */
-header{position:sticky;top:0;z-index:50;background:rgba(244,241,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s}
+header{position:sticky;top:0;z-index:50;background:rgba(17,18,22,.94);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s}
 header.scrolled{border-color:var(--line)}
 .nav{display:flex;justify-content:space-between;align-items:center;height:72px}
 .logo{font:500 1.125rem var(--serif);text-decoration:none}
@@ -96,7 +96,7 @@ header.scrolled{border-color:var(--line)}
 .card .meta{display:flex;justify-content:space-between;gap:1rem;margin-top:1rem;font-size:.8125rem;color:var(--muted);letter-spacing:.04em}
 .card h3{font-size:1.5rem;margin-top:.35rem}
 .card .more{font-size:.875rem;color:var(--accent);margin-top:.5rem;display:inline-block}
-.ph{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.5rem;border:1px dashed #A39A8D;color:var(--muted);font-size:.875rem;text-align:center;padding:1.5rem;background:repeating-linear-gradient(135deg,var(--bg-2) 0 12px,#E4DED5 12px 24px)}
+.ph{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.5rem;border:1px dashed #A39A8D;color:var(--muted);font-size:.875rem;text-align:center;padding:1.5rem;background:repeating-linear-gradient(135deg,var(--bg-2) 0 12px,#24252D 12px 24px)}
 .ph b{font:400 1.25rem var(--serif);color:var(--ink)}
 
 /* Modal */
@@ -125,7 +125,7 @@ dialog::backdrop{background:rgba(26,24,23,.7)}
 .job ul{grid-column:8/13;list-style:none;color:var(--muted);font-size:.9875rem}
 .job li{padding-left:1.25rem;position:relative;margin-bottom:.4rem}
 .job li::before{content:"";position:absolute;left:0;top:.7em;width:.5rem;height:1px;background:var(--accent)}
-.job.featured{background:var(--ink);color:var(--bg);padding:3rem clamp(1.25rem,3vw,2.5rem);margin:0 calc(-1*clamp(1.25rem,3vw,2.5rem));border:0}
+.job.featured{background:#1A1B21;color:var(--ink);padding:3rem clamp(1.25rem,3vw,2.5rem);margin:0 calc(-1*clamp(1.25rem,3vw,2.5rem));border:0}
 .job.featured .when,.job.featured ul,.job.featured .role p{color:#CFC8BE}
 .job.featured h3{font-size:clamp(2rem,3.5vw,2.75rem)}
 .job.featured .badge{display:inline-block;font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#F0B9A8;margin-bottom:.75rem}
@@ -140,13 +140,17 @@ dialog::backdrop{background:rgba(26,24,23,.7)}
 .skill-block .num{font:300 1rem var(--serif);color:var(--accent)}
 .skill-block h3{font-size:clamp(1.75rem,3vw,2.5rem);margin:.5rem 0 1.5rem}
 .skill-block ul{list-style:none}
-.skill-block li{font:300 clamp(1.125rem,1.6vw,1.375rem) var(--serif);padding:.65rem 0;border-top:1px solid var(--line)}
+.skill-block li{font:500 clamp(1.05rem,1.5vw,1.25rem) var(--sans);padding:.65rem 0;border-top:1px solid var(--line)}
 .skills-sub{margin-top:1.5rem;display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;padding:1.5rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.9375rem;color:var(--muted)}
 .skills-sub strong{font:600 .75rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
 .tools{margin-top:1rem;font-size:.875rem;color:var(--muted)}
+.cert-list{list-style:none;margin-top:.5rem}
+.cert-list li{padding:.55rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+.cert-list strong{display:block;color:var(--ink);font-weight:600}
+.cert-list span{display:block;font-size:.82rem}
 
 /* Contato */
-.contact{background:var(--ink);color:var(--bg);border:0}
+.contact{background:#090A0D;color:var(--ink);border:0}
 .contact .eyebrow{color:#F0B9A8}
 .contact h2{font-size:clamp(2.75rem,7vw,6rem);font-weight:300;max-width:14ch;margin:1.5rem 0 2.5rem}
 .contact h2 em{color:#F0B9A8}
@@ -294,7 +298,12 @@ footer{background:var(--ink);color:#A9A198;font-size:.8125rem;padding:2rem 0;bor
       </ol>
       <div class="edu reveal">
         <div><h4>Formação</h4><p>Design Gráfico<br>Até o 6º semestre cursado</p></div>
-        <div><h4>Certificações</h4><p>Google UX Design · Google Data Analytics</p></div>
+        <div><h4>Certificações e cursos</h4><ul class="cert-list">
+          <li><strong>Google UX Design</strong><span>Google · Emitida em mai. de 2025</span></li>
+          <li><strong>JavaScript Básico</strong><span>Curso em Vídeo · Emitida em jan. de 2023</span></li>
+          <li><strong>HTML5 e CSS3 Básico</strong><span>Curso em Vídeo · Emitida em jan. de 2023</span></li>
+          <li><strong>Inglês — 200 horas</strong><span>Memorize International Language – Mil Idiomas · Emitida em ago. de 2016</span></li>
+        </ul></div>
         <div><h4>Idiomas</h4><p>Português (nativo) · Inglês (profissional pleno)</p></div>
       </div>
     </div>
